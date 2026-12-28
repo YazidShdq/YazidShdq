@@ -71,19 +71,7 @@ I have experience developing a government institution's website and building a p
 
 ---
 
-## 04. GITHUB STATISTICS
-
-<div align="center">
-
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=YazidShdq&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=A78BFA&text_color=C9D1D9&rank_icon=github" />
-
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YazidShdq&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&text_color=C9D1D9" />
-
-</div>
-
----
-
-## 05. CONTRIBUTION ACTIVITY
+## 04. CONTRIBUTION ACTIVITY
 
 <div align="center">
 
@@ -93,7 +81,7 @@ I have experience developing a government institution's website and building a p
 
 ---
 
-## 06. CONNECT WITH ME
+## 05. CONNECT WITH ME
 
 <div align="center">
 
